@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Stop : tu viens de scanner un QR code inconnu</title>
+<style>
+:root{--b:#A10E2F;--bf:#600815;--bc:#e4c8cb;--g:#65696B;--n:#1b1b1d}
+*{box-sizing:border-box;margin:0}
+body{font-family:"Source Sans 3","Source Sans Pro",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--n);background:#fff;font-size:18px;line-height:1.45}
+main{max-width:520px;margin:auto}
+section{padding:34px 22px}
+.hero{background:var(--b);color:#fff;padding-top:44px}
+.hero h1{font-size:46px;line-height:1.02;font-weight:800;letter-spacing:-.02em}
+.hero p{margin-top:16px;font-size:20px}
+.safe{margin-top:22px;border-left:4px solid #fff;padding:4px 0 4px 14px;font-weight:600}
+h2{font-size:27px;line-height:1.12;font-weight:800;letter-spacing:-.01em;margin-bottom:10px;text-wrap:balance}
+dl{margin-top:16px;border-top:2px solid var(--n)}
+dl div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid #d9d9db;padding:11px 0}
+dt{color:var(--g)}dd{font-weight:700;text-align:right}
+.note{color:var(--g);font-size:16px;margin-top:12px}
+.quiz{background:#f7eff0}
+.q{margin-top:18px}
+.q p{font-weight:600;font-size:20px}
+.q .r{display:flex;gap:10px;margin-top:12px}
+button{flex:1;min-height:52px;font-family:inherit;font-size:18px;font-weight:700;line-height:1.1;border:2px solid var(--b);background:#fff;color:var(--b);border-radius:6px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--n);outline-offset:2px}
+button.on{background:var(--b);color:#fff}
+.fb{margin-top:12px;display:none}
+.fb.show{display:block}
+ol{padding-left:0;list-style:none;counter-reset:a;margin-top:14px}
+ol li{counter-increment:a;padding:12px 0 12px 44px;position:relative;border-bottom:1px solid #d9d9db}
+ol li:before{content:counter(a);position:absolute;left:0;top:6px;font-size:30px;font-weight:800;color:var(--b)}
+.fin{background:var(--bf);color:#fff}.fin a{color:#fff}
+.fin p+p{margin-top:12px}
+</style></head><body><main>
+<section class="hero"><h1>Stop.<br>Tu as lu l’adresse avant d’ouvrir&nbsp;?</h1>
+<p>Tu viens de scanner un QR code sans savoir où il menait. C’est exactement ce qu’attend un escroc.</p>
+<p class="safe">Ici, aucun risque&nbsp;: c’est l’atelier cybersécurité du BUT Réseaux &amp; Télécommunications. Cette page ne te demande rien et ne collecte aucune donnée personnelle.</p></section>
+
+<section><h2>Ce que n’importe quelle page peut lire sans te demander</h2>
+<dl><div><dt>Ton appareil</dt><dd id="a">–</dd></div><div><dt>Ta langue</dt><dd id="l">–</dd></div><div><dt>Ton fuseau horaire</dt><dd id="f">–</dd></div><div><dt>La taille de ton écran</dt><dd id="e">–</dd></div></dl>
+<p class="note">Ces informations sont lues et affichées par ton propre téléphone, rien n’est envoyé. Elles disparaissent quand tu fermes la page.</p></section>
+
+<section class="quiz"><h2>Tu ouvres ou tu te méfies&nbsp;?</h2>
+<div class="q" data-ok="1"><p>Sur un horodateur, un QR code «&nbsp;Payez ici&nbsp;» est collé par-dessus un autre.</p><div class="r"><button data-v="0">J’ouvre</button><button data-v="1">Je me méfie</button></div><p class="fb note" aria-live="polite"></p><template>Un autocollant recouvre peut-être le vrai code. Passe par l’application officielle ou le site de la ville.</template></div>
+<div class="q" data-ok="0"><p>Sur l’affiche de la JPO, l’adresse écrite sous le code est la même que celle que ton téléphone affiche.</p><div class="r"><button data-v="0">J’ouvre</button><button data-v="1">Je me méfie</button></div><p class="fb note" aria-live="polite"></p><template>L’adresse est annoncée, tu peux la comparer, et c’est celle du site officiel. Un QR code n’est pas dangereux en soi.</template></div>
+<div class="q" data-ok="1"><p>Après un scan, une page te demande ta carte bancaire pour «&nbsp;débloquer un colis&nbsp;».</p><div class="r"><button data-v="0">J’ouvre</button><button data-v="1">Je me méfie</button></div><p class="fb note" aria-live="polite"></p><template>Ferme la page. Va toi-même sur le site du transporteur pour vérifier ton colis.</template></div>
+</section>
+
+<section><h2>Quatre réflexes à garder</h2><ol>
+<li>Regarde le support&nbsp;: un code recollé ou isolé est suspect.</li>
+<li>Lis l’adresse affichée par ton téléphone avant d’appuyer.</li>
+<li>Ne donne jamais un mot de passe ou une carte bancaire après un scan.</li>
+<li>Au moindre doute, tape toi-même l’adresse du site officiel.</li></ol></section>
+
+<section class="fin"><h2>Comprendre l’attaque pour mieux protéger</h2>
+<p>C’est une des choses qu’on apprend en BUT R&amp;T, notamment dans le parcours Cybersécurité. Pose tes questions à l’étudiant qui anime l’atelier.</p>
+<p>Victime d’une arnaque&nbsp;? L’aide officielle est sur <strong>17cyber.gouv.fr</strong> et <strong>cybermalveillance.gouv.fr</strong>.</p></section>
+</main><script>
+(function(){var u=navigator.userAgent,$=function(i){return document.getElementById(i)};
+$('a').textContent=/iPhone/.test(u)?'iPhone':/iPad/.test(u)?'iPad':/Android/.test(u)?'Android':/Windows/.test(u)?'PC Windows':/Mac/.test(u)?'Mac':'Non identifié';
+$('l').textContent=navigator.language||'–';
+try{$('f').textContent=Intl.DateTimeFormat().resolvedOptions().timeZone.replace('_',' ')}catch(e){}
+$('e').textContent=screen.width+' × '+screen.height;
+document.querySelectorAll('.q').forEach(function(q){q.querySelectorAll('button').forEach(function(b){b.onclick=function(){
+q.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});
+var f=q.querySelector('.fb');f.textContent=(b.dataset.v===q.dataset.ok?'Bien vu. ':'Pas tout à fait. ')+q.querySelector('template').innerHTML.trim();f.classList.add('show')}})})})();
+</script></body></html>
